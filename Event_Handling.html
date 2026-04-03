@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Part 3</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+        button {
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<button id="btn">Click Me</button>
+<p id="message"></p>
+
+<script>
+let button = document.getElementById("btn");
+let paragraph = document.getElementById("message");
+
+button.addEventListener("click", function() {
+    paragraph.innerText = "You clicked the button!";
+});
+</script>
+
+</body>
+</html>
